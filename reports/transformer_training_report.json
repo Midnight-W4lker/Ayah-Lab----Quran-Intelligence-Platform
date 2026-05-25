@@ -1,0 +1,120 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "label_mode": "assistive",
+  "label_policy": "weak_assistive_theme_labels_for_lab_demo",
+  "accuracy": 0.49439102564102566,
+  "macro_f1": 0.19139913591898283,
+  "classification_report": {
+    "Charity & Social Responsibility": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 16.0
+    },
+    "Community Defense & Struggle": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 10.0
+    },
+    "Creation, Signs & Reflection": {
+      "precision": 0.6258992805755396,
+      "recall": 0.6796875,
+      "f1-score": 0.651685393258427,
+      "support": 128.0
+    },
+    "General Guidance & Reflection": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 17.0
+    },
+    "Hereafter & Accountability": {
+      "precision": 0.3252032520325203,
+      "recall": 0.6106870229007634,
+      "f1-score": 0.4244031830238727,
+      "support": 131.0
+    },
+    "Justice, Character & Ethics": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 61.0
+    },
+    "Knowledge & Learning": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 40.0
+    },
+    "Law, Family & Community": {
+      "precision": 0.2653061224489796,
+      "recall": 0.13402061855670103,
+      "f1-score": 0.1780821917808219,
+      "support": 97.0
+    },
+    "Mercy, Forgiveness & Hope": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 43.0
+    },
+    "Patience, Trials & Resilience": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 12.0
+    },
+    "Prophets & Nations": {
+      "precision": 0.5352112676056338,
+      "recall": 0.6785714285714286,
+      "f1-score": 0.5984251968503937,
+      "support": 112.0
+    },
+    "Revelation & Guidance": {
+      "precision": 0.5163398692810458,
+      "recall": 0.5939849624060151,
+      "f1-score": 0.5524475524475524,
+      "support": 133.0
+    },
+    "Supplication & Personal Spirituality": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 39.0
+    },
+    "Tawhid & Faith": {
+      "precision": 0.5433526011560693,
+      "recall": 0.831858407079646,
+      "f1-score": 0.6573426573426573,
+      "support": 339.0
+    },
+    "Warning, Sin & Repentance": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 37.0
+    },
+    "Worship & Devotion": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 33.0
+    },
+    "accuracy": 0.49439102564102566,
+    "macro avg": {
+      "precision": 0.17570702456873677,
+      "recall": 0.22055062121965963,
+      "f1-score": 0.19139913591898283,
+      "support": 1248.0
+    },
+    "weighted avg": {
+      "precision": 0.36960322450769056,
+      "recall": 0.49439102564102566,
+      "f1-score": 0.4163660474982973,
+      "support": 1248.0
+    }
+  },
+  "quran_respect_policy": "Transformer predictions are assistive only unless labels are audited.",
+  "saved_model_dir": "models\\bert_model"
+}

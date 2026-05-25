@@ -1,0 +1,4 @@
+# Optional heavy dependencies only if you want to run the original deep learning notebook/BERT runtime.
+torch>=2.0
+transformers>=4.38
+safetensors>=0.4

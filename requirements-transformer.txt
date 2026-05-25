@@ -1,0 +1,6 @@
+# Optional Transformer/BERT training dependencies
+# The script is version-compatible with both evaluation_strategy and eval_strategy APIs.
+transformers>=4.40,<6
+datasets>=2.18
+accelerate>=0.29
+evaluate>=0.4

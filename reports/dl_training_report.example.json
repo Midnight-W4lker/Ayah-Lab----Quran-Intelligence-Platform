@@ -1,0 +1,7 @@
+{
+  "project": "AyahLab DL Final Project",
+  "label_mode": "assistive",
+  "label_policy": "weak_assistive_theme_labels_for_lab_demo",
+  "quran_respect_policy": "Model outputs are assistive theme-navigation labels only unless trained from audited labels; they are not tafsir/fatwa.",
+  "note": "Run scripts/train_deep_learning_models.py to generate real metrics on your machine. This example file intentionally contains no fabricated scores."
+}

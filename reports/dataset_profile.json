@@ -1,0 +1,736 @@
+{
+  "total_ayahs": 6236,
+  "total_surahs": 114,
+  "total_juz": 30,
+  "duplicate_refs": 0,
+  "missing_core": {
+    "surah_no": 0,
+    "surah_name_english": 0,
+    "classification": 0,
+    "ayah_no": 0,
+    "english_translation": 0,
+    "original_arabic_text": 0,
+    "juz": 0
+  },
+  "classification_counts": {
+    "Makki": 4479,
+    "Medani": 1750,
+    "Middle": 6,
+    "Juhfa": 1
+  },
+  "theme_counts": {
+    "Tawhid & Faith": 1692,
+    "Revelation & Guidance": 666,
+    "Hereafter & Accountability": 654,
+    "Creation, Signs & Reflection": 641,
+    "Prophets & Nations": 558,
+    "Law, Family & Community": 482,
+    "Justice, Character & Ethics": 303,
+    "Mercy, Forgiveness & Hope": 215,
+    "Knowledge & Learning": 202,
+    "Supplication & Personal Spirituality": 195,
+    "Warning, Sin & Repentance": 186,
+    "Worship & Devotion": 167,
+    "General Guidance & Reflection": 84,
+    "Charity & Social Responsibility": 78,
+    "Patience, Trials & Resilience": 62,
+    "Community Defense & Struggle": 51
+  },
+  "review_needed": 4559,
+  "avg_arabic_words": 13.177677998717126,
+  "avg_arabic_letters": 54.69884541372675,
+  "issues": [
+    {
+      "severity": "medium",
+      "area": "classification",
+      "message": "Non-standard classification values found: Juhfa, Middle"
+    }
+  ],
+  "surah_index": [
+    {
+      "surah_no": 1,
+      "surah_name_english": "Al-Fatiha",
+      "ayah_count": 7
+    },
+    {
+      "surah_no": 2,
+      "surah_name_english": "Al-Baqara",
+      "ayah_count": 286
+    },
+    {
+      "surah_no": 3,
+      "surah_name_english": "Al Imran",
+      "ayah_count": 200
+    },
+    {
+      "surah_no": 4,
+      "surah_name_english": "An-Nisa'",
+      "ayah_count": 176
+    },
+    {
+      "surah_no": 5,
+      "surah_name_english": "Al-Ma'ida",
+      "ayah_count": 120
+    },
+    {
+      "surah_no": 6,
+      "surah_name_english": "Al-An'am",
+      "ayah_count": 165
+    },
+    {
+      "surah_no": 7,
+      "surah_name_english": "Al-A'raf",
+      "ayah_count": 206
+    },
+    {
+      "surah_no": 8,
+      "surah_name_english": "Al-Anfal",
+      "ayah_count": 75
+    },
+    {
+      "surah_no": 9,
+      "surah_name_english": "At-Tawba",
+      "ayah_count": 129
+    },
+    {
+      "surah_no": 10,
+      "surah_name_english": "Yunus",
+      "ayah_count": 109
+    },
+    {
+      "surah_no": 11,
+      "surah_name_english": "Hud",
+      "ayah_count": 123
+    },
+    {
+      "surah_no": 12,
+      "surah_name_english": "Yusuf",
+      "ayah_count": 111
+    },
+    {
+      "surah_no": 13,
+      "surah_name_english": "Ar-Ra'd",
+      "ayah_count": 43
+    },
+    {
+      "surah_no": 14,
+      "surah_name_english": "Ibrahim",
+      "ayah_count": 52
+    },
+    {
+      "surah_no": 15,
+      "surah_name_english": "Al-Hijr",
+      "ayah_count": 99
+    },
+    {
+      "surah_no": 16,
+      "surah_name_english": "An-Nahl",
+      "ayah_count": 128
+    },
+    {
+      "surah_no": 17,
+      "surah_name_english": "Al-Isra'",
+      "ayah_count": 111
+    },
+    {
+      "surah_no": 18,
+      "surah_name_english": "Al-Kahf",
+      "ayah_count": 110
+    },
+    {
+      "surah_no": 19,
+      "surah_name_english": "Maryam",
+      "ayah_count": 98
+    },
+    {
+      "surah_no": 20,
+      "surah_name_english": "Ta-Ha",
+      "ayah_count": 135
+    },
+    {
+      "surah_no": 21,
+      "surah_name_english": "Al-Anbiya'",
+      "ayah_count": 112
+    },
+    {
+      "surah_no": 22,
+      "surah_name_english": "Al-Hajj",
+      "ayah_count": 78
+    },
+    {
+      "surah_no": 23,
+      "surah_name_english": "Al-Mu'minoon",
+      "ayah_count": 118
+    },
+    {
+      "surah_no": 24,
+      "surah_name_english": "An-Nur",
+      "ayah_count": 64
+    },
+    {
+      "surah_no": 25,
+      "surah_name_english": "Al-Furqan",
+      "ayah_count": 77
+    },
+    {
+      "surah_no": 26,
+      "surah_name_english": "Ash-Shu'ara",
+      "ayah_count": 227
+    },
+    {
+      "surah_no": 27,
+      "surah_name_english": "An-Naml",
+      "ayah_count": 93
+    },
+    {
+      "surah_no": 28,
+      "surah_name_english": "Al-Qasas",
+      "ayah_count": 88
+    },
+    {
+      "surah_no": 29,
+      "surah_name_english": "Al-Ankabut",
+      "ayah_count": 69
+    },
+    {
+      "surah_no": 30,
+      "surah_name_english": "Ar-Rum",
+      "ayah_count": 60
+    },
+    {
+      "surah_no": 31,
+      "surah_name_english": "Luqman",
+      "ayah_count": 34
+    },
+    {
+      "surah_no": 32,
+      "surah_name_english": "As-Sajda",
+      "ayah_count": 30
+    },
+    {
+      "surah_no": 33,
+      "surah_name_english": "Al-Ahzab",
+      "ayah_count": 73
+    },
+    {
+      "surah_no": 34,
+      "surah_name_english": "Saba'",
+      "ayah_count": 54
+    },
+    {
+      "surah_no": 35,
+      "surah_name_english": "Fatir",
+      "ayah_count": 45
+    },
+    {
+      "surah_no": 36,
+      "surah_name_english": "Ya Seen",
+      "ayah_count": 83
+    },
+    {
+      "surah_no": 37,
+      "surah_name_english": "As-Saffat",
+      "ayah_count": 182
+    },
+    {
+      "surah_no": 38,
+      "surah_name_english": "Sad",
+      "ayah_count": 88
+    },
+    {
+      "surah_no": 39,
+      "surah_name_english": "Az-Zumar",
+      "ayah_count": 75
+    },
+    {
+      "surah_no": 40,
+      "surah_name_english": "Ghafir",
+      "ayah_count": 85
+    },
+    {
+      "surah_no": 41,
+      "surah_name_english": "Fussilat",
+      "ayah_count": 54
+    },
+    {
+      "surah_no": 42,
+      "surah_name_english": "Ash-Shura",
+      "ayah_count": 53
+    },
+    {
+      "surah_no": 43,
+      "surah_name_english": "Az-Zukhruf",
+      "ayah_count": 89
+    },
+    {
+      "surah_no": 44,
+      "surah_name_english": "Ad-Dukhan",
+      "ayah_count": 59
+    },
+    {
+      "surah_no": 45,
+      "surah_name_english": "Al-Jathiya",
+      "ayah_count": 37
+    },
+    {
+      "surah_no": 46,
+      "surah_name_english": "Al-Ahqaf",
+      "ayah_count": 35
+    },
+    {
+      "surah_no": 47,
+      "surah_name_english": "Muhammad",
+      "ayah_count": 38
+    },
+    {
+      "surah_no": 48,
+      "surah_name_english": "Al-Fath",
+      "ayah_count": 29
+    },
+    {
+      "surah_no": 49,
+      "surah_name_english": "Al-Hujurat",
+      "ayah_count": 18
+    },
+    {
+      "surah_no": 50,
+      "surah_name_english": "Qaf",
+      "ayah_count": 45
+    },
+    {
+      "surah_no": 51,
+      "surah_name_english": "Adh-Dhariyat",
+      "ayah_count": 60
+    },
+    {
+      "surah_no": 52,
+      "surah_name_english": "At-Tur",
+      "ayah_count": 49
+    },
+    {
+      "surah_no": 53,
+      "surah_name_english": "An-Najm",
+      "ayah_count": 62
+    },
+    {
+      "surah_no": 54,
+      "surah_name_english": "Al-Qamar",
+      "ayah_count": 55
+    },
+    {
+      "surah_no": 55,
+      "surah_name_english": "Ar-Rahman",
+      "ayah_count": 78
+    },
+    {
+      "surah_no": 56,
+      "surah_name_english": "Al-Waqi'a",
+      "ayah_count": 96
+    },
+    {
+      "surah_no": 57,
+      "surah_name_english": "Al-Hadid",
+      "ayah_count": 29
+    },
+    {
+      "surah_no": 58,
+      "surah_name_english": "Al-Mujadila",
+      "ayah_count": 22
+    },
+    {
+      "surah_no": 59,
+      "surah_name_english": "Al-Hashr",
+      "ayah_count": 24
+    },
+    {
+      "surah_no": 60,
+      "surah_name_english": "Al-Mumtahina",
+      "ayah_count": 13
+    },
+    {
+      "surah_no": 61,
+      "surah_name_english": "As-Saff",
+      "ayah_count": 14
+    },
+    {
+      "surah_no": 62,
+      "surah_name_english": "Al-Jumu'a",
+      "ayah_count": 11
+    },
+    {
+      "surah_no": 63,
+      "surah_name_english": "Al-Munafiqun",
+      "ayah_count": 11
+    },
+    {
+      "surah_no": 64,
+      "surah_name_english": "At-Taghabun",
+      "ayah_count": 18
+    },
+    {
+      "surah_no": 65,
+      "surah_name_english": "At-Talaq",
+      "ayah_count": 12
+    },
+    {
+      "surah_no": 66,
+      "surah_name_english": "At-Tahrim",
+      "ayah_count": 12
+    },
+    {
+      "surah_no": 67,
+      "surah_name_english": "Al-Mulk",
+      "ayah_count": 30
+    },
+    {
+      "surah_no": 68,
+      "surah_name_english": "Al-Qalam",
+      "ayah_count": 52
+    },
+    {
+      "surah_no": 69,
+      "surah_name_english": "Al-Haqqa",
+      "ayah_count": 52
+    },
+    {
+      "surah_no": 70,
+      "surah_name_english": "Al-Ma'arij",
+      "ayah_count": 44
+    },
+    {
+      "surah_no": 71,
+      "surah_name_english": "Nuh",
+      "ayah_count": 28
+    },
+    {
+      "surah_no": 72,
+      "surah_name_english": "Al-Jinn",
+      "ayah_count": 28
+    },
+    {
+      "surah_no": 73,
+      "surah_name_english": "Al-Muzzammil",
+      "ayah_count": 20
+    },
+    {
+      "surah_no": 74,
+      "surah_name_english": "Al-Muddathir",
+      "ayah_count": 56
+    },
+    {
+      "surah_no": 75,
+      "surah_name_english": "Al-Qiyama",
+      "ayah_count": 40
+    },
+    {
+      "surah_no": 76,
+      "surah_name_english": "Al-Insan",
+      "ayah_count": 31
+    },
+    {
+      "surah_no": 77,
+      "surah_name_english": "Al-Mursalat",
+      "ayah_count": 50
+    },
+    {
+      "surah_no": 78,
+      "surah_name_english": "An-Naba'",
+      "ayah_count": 40
+    },
+    {
+      "surah_no": 79,
+      "surah_name_english": "An-Nazi'at",
+      "ayah_count": 46
+    },
+    {
+      "surah_no": 80,
+      "surah_name_english": "Abasa",
+      "ayah_count": 42
+    },
+    {
+      "surah_no": 81,
+      "surah_name_english": "At-Takwir",
+      "ayah_count": 29
+    },
+    {
+      "surah_no": 82,
+      "surah_name_english": "Al-Infitar",
+      "ayah_count": 19
+    },
+    {
+      "surah_no": 83,
+      "surah_name_english": "Al-Mutaffifeen",
+      "ayah_count": 36
+    },
+    {
+      "surah_no": 84,
+      "surah_name_english": "Al-Inshiqaq",
+      "ayah_count": 25
+    },
+    {
+      "surah_no": 85,
+      "surah_name_english": "Al-Burooj",
+      "ayah_count": 22
+    },
+    {
+      "surah_no": 86,
+      "surah_name_english": "At-Tariq",
+      "ayah_count": 17
+    },
+    {
+      "surah_no": 87,
+      "surah_name_english": "Al-A'la",
+      "ayah_count": 19
+    },
+    {
+      "surah_no": 88,
+      "surah_name_english": "Al-Ghashiya",
+      "ayah_count": 26
+    },
+    {
+      "surah_no": 89,
+      "surah_name_english": "Al-Fajr",
+      "ayah_count": 30
+    },
+    {
+      "surah_no": 90,
+      "surah_name_english": "Al-Balad",
+      "ayah_count": 20
+    },
+    {
+      "surah_no": 91,
+      "surah_name_english": "Ash-Shams",
+      "ayah_count": 15
+    },
+    {
+      "surah_no": 92,
+      "surah_name_english": "Al-Lail",
+      "ayah_count": 21
+    },
+    {
+      "surah_no": 93,
+      "surah_name_english": "Ad-Dhuha",
+      "ayah_count": 11
+    },
+    {
+      "surah_no": 94,
+      "surah_name_english": "Ash-Sharh",
+      "ayah_count": 8
+    },
+    {
+      "surah_no": 95,
+      "surah_name_english": "At-Teen",
+      "ayah_count": 8
+    },
+    {
+      "surah_no": 96,
+      "surah_name_english": "Al-Alaq",
+      "ayah_count": 19
+    },
+    {
+      "surah_no": 97,
+      "surah_name_english": "Al-Qadr",
+      "ayah_count": 5
+    },
+    {
+      "surah_no": 98,
+      "surah_name_english": "Al-Bayyina",
+      "ayah_count": 8
+    },
+    {
+      "surah_no": 99,
+      "surah_name_english": "Az-Zalzala",
+      "ayah_count": 8
+    },
+    {
+      "surah_no": 100,
+      "surah_name_english": "Al-'Adiyat",
+      "ayah_count": 11
+    },
+    {
+      "surah_no": 101,
+      "surah_name_english": "Al-Qari'a",
+      "ayah_count": 11
+    },
+    {
+      "surah_no": 102,
+      "surah_name_english": "At-Takathur",
+      "ayah_count": 8
+    },
+    {
+      "surah_no": 103,
+      "surah_name_english": "Al-'Asr",
+      "ayah_count": 3
+    },
+    {
+      "surah_no": 104,
+      "surah_name_english": "Al-Humaza",
+      "ayah_count": 9
+    },
+    {
+      "surah_no": 105,
+      "surah_name_english": "Al-Feel",
+      "ayah_count": 5
+    },
+    {
+      "surah_no": 106,
+      "surah_name_english": "Quraysh",
+      "ayah_count": 4
+    },
+    {
+      "surah_no": 107,
+      "surah_name_english": "Al-Ma'oon",
+      "ayah_count": 7
+    },
+    {
+      "surah_no": 108,
+      "surah_name_english": "Al-Kawthar",
+      "ayah_count": 3
+    },
+    {
+      "surah_no": 109,
+      "surah_name_english": "Al-Kafiroon",
+      "ayah_count": 6
+    },
+    {
+      "surah_no": 110,
+      "surah_name_english": "An-Nasr",
+      "ayah_count": 3
+    },
+    {
+      "surah_no": 111,
+      "surah_name_english": "Al-Masad",
+      "ayah_count": 5
+    },
+    {
+      "surah_no": 112,
+      "surah_name_english": "Al-Ikhlas",
+      "ayah_count": 4
+    },
+    {
+      "surah_no": 113,
+      "surah_name_english": "Al-Falaq",
+      "ayah_count": 5
+    },
+    {
+      "surah_no": 114,
+      "surah_name_english": "An-Nas",
+      "ayah_count": 6
+    }
+  ],
+  "theme_taxonomy": {
+    "Tawhid & Faith": {
+      "description": "Allah's oneness, belief, iman, divine attributes, trust in Allah, and foundations of worship.",
+      "study_use": "Use for verses centered on belief, Allah's names/attributes, iman, shirk, and certainty.",
+      "caution": "Do not reduce creed to a keyword match; the tag is only an aid for navigation and review.",
+      "icon": "🕋",
+      "color": "#0E5B43"
+    },
+    "Revelation & Guidance": {
+      "description": "Quran, revelation, guidance, straight path, wisdom, reminders, signs, and clarity.",
+      "study_use": "Use for verses about the Book, guidance, reminders, truth, wisdom, and the straight path.",
+      "caution": "Guidance themes often overlap with faith, law, and stories; inspect the ayah context before presentation.",
+      "icon": "🧭",
+      "color": "#1D6F5A"
+    },
+    "Worship & Devotion": {
+      "description": "Salah, prayer, fasting, remembrance, gratitude, du'a, charity as worship, and devotional obedience.",
+      "study_use": "Use for verses that command or describe direct acts of worship and remembrance.",
+      "caution": "Legal rulings around worship require fiqh/tafsir review; the app only surfaces candidate verses.",
+      "icon": "🤲",
+      "color": "#287A62"
+    },
+    "Mercy, Forgiveness & Hope": {
+      "description": "Allah's mercy, forgiveness, repentance, relief, ease, hope, blessings, and compassion.",
+      "study_use": "Use for verses emphasizing rahmah, maghfirah, tawbah, ease after hardship, and divine generosity.",
+      "caution": "Balance hope verses with their immediate context and conditions mentioned in the ayah.",
+      "icon": "🌿",
+      "color": "#3B8F72"
+    },
+    "Prophets & Nations": {
+      "description": "Stories of prophets, previous nations, messengers, trials, deliverance, and lessons from history.",
+      "study_use": "Use for narrative passages involving prophets, communities, messengers, and historical warnings.",
+      "caution": "Narrative lessons should not be detached from reliable tafsir and the surrounding passage.",
+      "icon": "📜",
+      "color": "#4B8062"
+    },
+    "Hereafter & Accountability": {
+      "description": "Resurrection, judgement, paradise, hellfire, reward, punishment, death, and accountability.",
+      "study_use": "Use for verses focused on akhirah, judgement, recompense, jannah, jahannam, and human accountability.",
+      "caution": "Descriptions of the unseen must be presented exactly as transmitted, without imaginative additions.",
+      "icon": "⚖️",
+      "color": "#755B2E"
+    },
+    "Justice, Character & Ethics": {
+      "description": "Justice, honesty, patience, humility, contracts, oppression, fairness, social conduct, and moral character.",
+      "study_use": "Use for verses dealing with rights, wrongdoing, fairness, manners, truthfulness, and personal ethics.",
+      "caution": "Ethical tags can be broad; present the exact ayah and avoid over-generalized moral claims.",
+      "icon": "⚖",
+      "color": "#8A6A35"
+    },
+    "Law, Family & Community": {
+      "description": "Family law, inheritance, marriage, divorce, contracts, community obligations, and social order.",
+      "study_use": "Use for verses with legal/community instruction, especially Madani passages.",
+      "caution": "This category needs the strongest scholarly review; never present extracted tags as fiqh rulings.",
+      "icon": "🏛️",
+      "color": "#8B7043"
+    },
+    "Patience, Trials & Resilience": {
+      "description": "Sabr, hardship, tests, perseverance, fear, grief, reliance, and relief.",
+      "study_use": "Use for verses about trials, endurance, consolation, steadfastness, and reliance upon Allah.",
+      "caution": "Pastoral use requires care; avoid using search results to dismiss someone's hardship.",
+      "icon": "⛰️",
+      "color": "#5E7D73"
+    },
+    "Creation, Signs & Reflection": {
+      "description": "Signs in creation, heavens and earth, nature, human creation, reflection, and intellect.",
+      "study_use": "Use for verses inviting reflection on the universe, life, creation, and divine signs.",
+      "caution": "Do not force modern scientific claims into ayahs; keep reflection within responsible limits.",
+      "icon": "🌙",
+      "color": "#3F6B78"
+    },
+    "Warning, Sin & Repentance": {
+      "description": "Warnings against disbelief, hypocrisy, arrogance, sin, corruption, and the call to return to Allah.",
+      "study_use": "Use for ayahs where warning, consequences, wrongdoing, and repentance are prominent.",
+      "caution": "Warnings must be conveyed with adab, accuracy, and context, not as personal accusations.",
+      "icon": "🛡️",
+      "color": "#7B5140"
+    },
+    "Charity & Social Responsibility": {
+      "description": "Zakah, sadaqah, feeding, care for poor/orphans/travelers, generosity, and public welfare.",
+      "study_use": "Use for verses about giving, spending in Allah's way, care for vulnerable people, and social responsibility.",
+      "caution": "Practical obligations depend on juristic details; this tag is for discovery and study only.",
+      "icon": "🤝",
+      "color": "#43765F"
+    },
+    "Supplication & Personal Spirituality": {
+      "description": "Du'a, seeking help, repentance in the heart, gratitude, fear and hope, and intimate devotion.",
+      "study_use": "Use for verses that sound like supplication, spiritual reflection, or direct personal turning to Allah.",
+      "caution": "Do not fabricate supplications; display the verse exactly and preserve translation boundaries.",
+      "icon": "🕯️",
+      "color": "#6E7355"
+    },
+    "Knowledge & Learning": {
+      "description": "Knowledge, reading, teaching, wisdom, reflection, understanding, and learning from revelation.",
+      "study_use": "Use for verses about knowledge, scholars, reading, teaching, reflection, and understanding.",
+      "caution": "Educational use should distinguish Quranic text, translation, tafsir, and human notes.",
+      "icon": "📚",
+      "color": "#386A83"
+    },
+    "Community Defense & Struggle": {
+      "description": "Community trials, defense, struggle, treaty, persecution, migration, and conflict-context passages.",
+      "study_use": "Use to separate conflict-context verses so they receive extra care, context, and scholarly review.",
+      "caution": "This theme is highly context-sensitive and must never be used to generate rulings, incitement, or decontextualized claims.",
+      "icon": "🛡",
+      "color": "#6B5E4A"
+    },
+    "General Guidance & Reflection": {
+      "description": "Fallback for verses where no narrow theme is confident enough. It invites human review rather than pretending certainty.",
+      "study_use": "Use when the pipeline is unsure or the ayah has broad guidance that should be reviewed manually.",
+      "caution": "Low-confidence results should be displayed as 'review needed', not as a finished theme decision.",
+      "icon": "✨",
+      "color": "#71746C"
+    }
+  },
+  "theme_policy": "Theme fields are assistive study/navigation tags unless an audited theme column is provided. They are not tafsir or fatwa."
+}

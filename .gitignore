@@ -1,0 +1,216 @@
+# ============================================================
+# AyahLab DL Project - Git Ignore
+# Keeps important files for:
+# - Dynamic dashboard metrics
+# - Training reports
+# - Model tracking
+# - Small trained model artifacts
+# Excludes:
+# - cache
+# - temporary files
+# - intermediate BERT checkpoints
+# - optimizer/scheduler resume files
+# ============================================================
+
+
+# ============================================================
+# Python cache / compiled files
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+
+# ============================================================
+# Virtual environments
+# ============================================================
+.venv/
+venv/
+env/
+ENV/
+
+
+# ============================================================
+# Environment / secrets
+# ============================================================
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+
+# ============================================================
+# OS / editor files
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# ============================================================
+# Jupyter temporary files
+# ============================================================
+.ipynb_checkpoints/
+
+
+# ============================================================
+# Logs and temporary runtime files
+# ============================================================
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+
+# ============================================================
+# Streamlit / app cache
+# ============================================================
+.streamlit/cache/
+.cache/
+
+
+# ============================================================
+# Data files
+# Keep the main Quran dataset and processed reporting data.
+# Ignore only temporary/generated cache folders.
+# ============================================================
+data/tmp/
+data/cache/
+processed/tmp/
+processed/cache/
+processed/*.tmp
+
+# Keep important processed dashboard data
+!processed/quran_enriched_assistive_tags.csv
+!processed/README.md
+
+
+# ============================================================
+# Reports
+# IMPORTANT:
+# Do NOT ignore training reports because the dashboard reads them.
+# These reports are needed for real-time metrics and instructor review.
+# ============================================================
+reports/tmp/
+reports/cache/
+
+# Keep real model reports
+!reports/*.json
+!reports/*.csv
+!reports/*.md
+
+# Keep examples too
+!reports/*.example.json
+!reports/README.md
+
+
+# ============================================================
+# Small trained model artifacts
+# These are acceptable if under GitHub/GitLab limits.
+# Keep them for app demo and instructor evaluation.
+# ============================================================
+!models/mlp_model.pt
+!models/cnn_model.pt
+!models/bilstm_model.pt
+!models/label_encoder.pkl
+!models/bert_label_encoder.pkl
+!models/transformer_label_encoder.pkl
+!models/tfidf.pkl
+!models/word2idx.pkl
+!models/README.md
+
+
+# ============================================================
+# BERT / Transformer model handling
+# Keep final BERT config/tokenizer/metadata/reporting files.
+# Do NOT keep intermediate checkpoints or training-resume states.
+#
+# If using Git LFS or GitLab, you may keep final model.safetensors.
+# If using normal GitHub without LFS, do not commit model.safetensors.
+# ============================================================
+
+# Ignore intermediate checkpoints
+models/bert_model/checkpoint-*/
+models/transformer_model/checkpoint-*/
+
+# Ignore training-resume files
+models/bert_model/**/optimizer.pt
+models/bert_model/**/scheduler.pt
+models/bert_model/**/rng_state.pth
+models/bert_model/**/training_args.bin
+models/bert_model/**/trainer_state.json
+
+models/transformer_model/**/optimizer.pt
+models/transformer_model/**/scheduler.pt
+models/transformer_model/**/rng_state.pth
+models/transformer_model/**/training_args.bin
+models/transformer_model/**/trainer_state.json
+
+# Keep final BERT/Transformer folder metadata
+!models/bert_model/
+!models/bert_model/README.md
+!models/bert_model/config.json
+!models/bert_model/tokenizer.json
+!models/bert_model/tokenizer_config.json
+!models/bert_model/vocab.txt
+!models/bert_model/special_tokens_map.json
+!models/bert_model/training_metadata.json
+!models/bert_model/model_index.json
+
+!models/transformer_model/
+!models/transformer_model/README.md
+!models/transformer_model/config.json
+!models/transformer_model/tokenizer.json
+!models/transformer_model/tokenizer_config.json
+!models/transformer_model/vocab.txt
+!models/transformer_model/special_tokens_map.json
+!models/transformer_model/training_metadata.json
+!models/transformer_model/model_index.json
+
+
+# ============================================================
+# Large final model weights
+#
+# Option A: If using Git LFS or GitLab LFS, DO NOT ignore these.
+# Option B: If using normal GitHub without LFS, uncomment these.
+# ============================================================
+
+# models/bert_model/model.safetensors
+# models/bert_model/pytorch_model.bin
+# models/transformer_model/model.safetensors
+# models/transformer_model/pytorch_model.bin
+
+
+# ============================================================
+# Hugging Face / experiment tracking cache
+# ============================================================
+.cache/huggingface/
+huggingface/
+transformers_cache/
+wandb/
+runs/
+
+
+# ============================================================
+# Build / packaging files
+# ============================================================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+
+# ============================================================
+# Test / coverage files
+# ============================================================
+.pytest_cache/
+.coverage
+htmlcov/

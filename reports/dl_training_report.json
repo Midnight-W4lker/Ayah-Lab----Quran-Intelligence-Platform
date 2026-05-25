@@ -1,0 +1,496 @@
+{
+  "project": "AyahLab DL Final Project",
+  "label_mode": "assistive",
+  "label_policy": "weak_assistive_theme_labels_for_lab_demo",
+  "quran_respect_policy": "Model outputs are assistive theme-navigation labels only unless trained from audited labels; they are not tafsir/fatwa.",
+  "dataset": {
+    "rows": 6236,
+    "classes": [
+      "Charity & Social Responsibility",
+      "Community Defense & Struggle",
+      "Creation, Signs & Reflection",
+      "General Guidance & Reflection",
+      "Hereafter & Accountability",
+      "Justice, Character & Ethics",
+      "Knowledge & Learning",
+      "Law, Family & Community",
+      "Mercy, Forgiveness & Hope",
+      "Patience, Trials & Resilience",
+      "Prophets & Nations",
+      "Revelation & Guidance",
+      "Supplication & Personal Spirituality",
+      "Tawhid & Faith",
+      "Warning, Sin & Repentance",
+      "Worship & Devotion"
+    ],
+    "train": 4365,
+    "validation": 935,
+    "test": 936
+  },
+  "device": "cuda",
+  "models": {
+    "mlp": {
+      "architecture": "TF-IDF -> Linear/ReLU/BatchNorm/Dropout MLP",
+      "parameters": 4264592,
+      "accuracy": 0.5737179487179487,
+      "macro_f1": 0.4111975465436234,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 2.1741038109974897,
+          "train_accuracy": 0.35074455899198165,
+          "val_loss": 1.9720597205952528,
+          "val_accuracy": 0.46203208556149733
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.3285817588181295,
+          "train_accuracy": 0.6190148911798397,
+          "val_loss": 1.5640570719611837,
+          "val_accuracy": 0.5390374331550802
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.7337229193963819,
+          "train_accuracy": 0.8048109965635739,
+          "val_loss": 1.525007710354851,
+          "val_accuracy": 0.5550802139037433
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.3986188609165834,
+          "train_accuracy": 0.8994272623138603,
+          "val_loss": 1.61641516048003,
+          "val_accuracy": 0.5689839572192513
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.22559645565105058,
+          "train_accuracy": 0.9418098510882016,
+          "val_loss": 1.7095737500624224,
+          "val_accuracy": 0.5625668449197861
+        }
+      ],
+      "classification_report": {
+        "Charity & Social Responsibility": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 11.0
+        },
+        "Community Defense & Struggle": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 7.0
+        },
+        "Creation, Signs & Reflection": {
+          "precision": 0.6868686868686869,
+          "recall": 0.7083333333333334,
+          "f1-score": 0.6974358974358974,
+          "support": 96.0
+        },
+        "General Guidance & Reflection": {
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1-score": 0.4,
+          "support": 12.0
+        },
+        "Hereafter & Accountability": {
+          "precision": 0.5403225806451613,
+          "recall": 0.6836734693877551,
+          "f1-score": 0.6036036036036037,
+          "support": 98.0
+        },
+        "Justice, Character & Ethics": {
+          "precision": 0.2553191489361702,
+          "recall": 0.2608695652173913,
+          "f1-score": 0.25806451612903225,
+          "support": 46.0
+        },
+        "Knowledge & Learning": {
+          "precision": 0.64,
+          "recall": 0.5161290322580645,
+          "f1-score": 0.5714285714285714,
+          "support": 31.0
+        },
+        "Law, Family & Community": {
+          "precision": 0.30851063829787234,
+          "recall": 0.3972602739726027,
+          "f1-score": 0.3473053892215569,
+          "support": 73.0
+        },
+        "Mercy, Forgiveness & Hope": {
+          "precision": 0.64,
+          "recall": 0.48484848484848486,
+          "f1-score": 0.5517241379310345,
+          "support": 33.0
+        },
+        "Patience, Trials & Resilience": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 9.0
+        },
+        "Prophets & Nations": {
+          "precision": 0.6206896551724138,
+          "recall": 0.6428571428571429,
+          "f1-score": 0.631578947368421,
+          "support": 84.0
+        },
+        "Revelation & Guidance": {
+          "precision": 0.5789473684210527,
+          "recall": 0.55,
+          "f1-score": 0.5641025641025641,
+          "support": 100.0
+        },
+        "Supplication & Personal Spirituality": {
+          "precision": 0.6086956521739131,
+          "recall": 0.4827586206896552,
+          "f1-score": 0.5384615384615384,
+          "support": 29.0
+        },
+        "Tawhid & Faith": {
+          "precision": 0.6888888888888889,
+          "recall": 0.7322834645669292,
+          "f1-score": 0.7099236641221374,
+          "support": 254.0
+        },
+        "Warning, Sin & Repentance": {
+          "precision": 0.3181818181818182,
+          "recall": 0.25,
+          "f1-score": 0.28,
+          "support": 28.0
+        },
+        "Worship & Devotion": {
+          "precision": 0.45454545454545453,
+          "recall": 0.4,
+          "f1-score": 0.425531914893617,
+          "support": 25.0
+        },
+        "accuracy": 0.5737179487179487,
+        "macro avg": {
+          "precision": 0.45881061825821445,
+          "recall": 0.39743833669570994,
+          "f1-score": 0.4111975465436234,
+          "support": 936.0
+        },
+        "weighted avg": {
+          "precision": 0.5652268281298769,
+          "recall": 0.5737179487179487,
+          "f1-score": 0.5640273759530662,
+          "support": 936.0
+        }
+      }
+    },
+    "cnn": {
+      "architecture": "Embedding -> multi-kernel Conv1D -> GlobalMaxPool -> Dropout -> Classifier",
+      "parameters": 963728,
+      "accuracy": 0.5534188034188035,
+      "macro_f1": 0.3707258409892821,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 3.6554218459375125,
+          "train_accuracy": 0.20916380297823597,
+          "val_loss": 2.1092873240537187,
+          "val_accuracy": 0.42459893048128344
+        },
+        {
+          "epoch": 2,
+          "train_loss": 2.2885630796045784,
+          "train_accuracy": 0.3965635738831615,
+          "val_loss": 1.87253851852315,
+          "val_accuracy": 0.4588235294117647
+        },
+        {
+          "epoch": 3,
+          "train_loss": 1.786737097989243,
+          "train_accuracy": 0.4829324169530355,
+          "val_loss": 1.7194111838060266,
+          "val_accuracy": 0.4983957219251337
+        },
+        {
+          "epoch": 4,
+          "train_loss": 1.4853492318423207,
+          "train_accuracy": 0.547766323024055,
+          "val_loss": 1.7222922652800452,
+          "val_accuracy": 0.49518716577540106
+        },
+        {
+          "epoch": 5,
+          "train_loss": 1.3291368762515527,
+          "train_accuracy": 0.5922107674684994,
+          "val_loss": 1.584545515310318,
+          "val_accuracy": 0.5508021390374331
+        }
+      ],
+      "classification_report": {
+        "Charity & Social Responsibility": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 11.0
+        },
+        "Community Defense & Struggle": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 7.0
+        },
+        "Creation, Signs & Reflection": {
+          "precision": 0.6941176470588235,
+          "recall": 0.6145833333333334,
+          "f1-score": 0.6519337016574586,
+          "support": 96.0
+        },
+        "General Guidance & Reflection": {
+          "precision": 0.5,
+          "recall": 0.4166666666666667,
+          "f1-score": 0.45454545454545453,
+          "support": 12.0
+        },
+        "Hereafter & Accountability": {
+          "precision": 0.49572649572649574,
+          "recall": 0.5918367346938775,
+          "f1-score": 0.5395348837209303,
+          "support": 98.0
+        },
+        "Justice, Character & Ethics": {
+          "precision": 0.18571428571428572,
+          "recall": 0.2826086956521739,
+          "f1-score": 0.22413793103448276,
+          "support": 46.0
+        },
+        "Knowledge & Learning": {
+          "precision": 0.48484848484848486,
+          "recall": 0.5161290322580645,
+          "f1-score": 0.5,
+          "support": 31.0
+        },
+        "Law, Family & Community": {
+          "precision": 0.34146341463414637,
+          "recall": 0.1917808219178082,
+          "f1-score": 0.24561403508771928,
+          "support": 73.0
+        },
+        "Mercy, Forgiveness & Hope": {
+          "precision": 0.7037037037037037,
+          "recall": 0.5757575757575758,
+          "f1-score": 0.6333333333333333,
+          "support": 33.0
+        },
+        "Patience, Trials & Resilience": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 9.0
+        },
+        "Prophets & Nations": {
+          "precision": 0.5408163265306123,
+          "recall": 0.6309523809523809,
+          "f1-score": 0.5824175824175825,
+          "support": 84.0
+        },
+        "Revelation & Guidance": {
+          "precision": 0.4927536231884058,
+          "recall": 0.68,
+          "f1-score": 0.5714285714285714,
+          "support": 100.0
+        },
+        "Supplication & Personal Spirituality": {
+          "precision": 0.8,
+          "recall": 0.27586206896551724,
+          "f1-score": 0.41025641025641024,
+          "support": 29.0
+        },
+        "Tawhid & Faith": {
+          "precision": 0.6633333333333333,
+          "recall": 0.7834645669291339,
+          "f1-score": 0.7184115523465704,
+          "support": 254.0
+        },
+        "Warning, Sin & Repentance": {
+          "precision": 1.0,
+          "recall": 0.07142857142857142,
+          "f1-score": 0.13333333333333333,
+          "support": 28.0
+        },
+        "Worship & Devotion": {
+          "precision": 0.8,
+          "recall": 0.16,
+          "f1-score": 0.26666666666666666,
+          "support": 25.0
+        },
+        "accuracy": 0.5534188034188035,
+        "macro avg": {
+          "precision": 0.48140483217114316,
+          "recall": 0.361941903034694,
+          "f1-score": 0.3707258409892821,
+          "support": 936.0
+        },
+        "weighted avg": {
+          "precision": 0.5633860072399545,
+          "recall": 0.5534188034188035,
+          "f1-score": 0.5303361891738261,
+          "support": 936.0
+        }
+      }
+    },
+    "bilstm": {
+      "architecture": "Embedding -> BiLSTM -> attention pooling -> Dropout -> Classifier",
+      "parameters": 993169,
+      "accuracy": 0.4946581196581197,
+      "macro_f1": 0.25971496264928756,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 2.3993723535046136,
+          "train_accuracy": 0.27101947308132873,
+          "val_loss": 2.213529786834105,
+          "val_accuracy": 0.3122994652406417
+        },
+        {
+          "epoch": 2,
+          "train_loss": 2.0490637264164318,
+          "train_accuracy": 0.3830469644902635,
+          "val_loss": 1.9911370177957464,
+          "val_accuracy": 0.4213903743315508
+        },
+        {
+          "epoch": 3,
+          "train_loss": 1.8214075872578572,
+          "train_accuracy": 0.45017182130584193,
+          "val_loss": 1.8658322183843603,
+          "val_accuracy": 0.4502673796791444
+        },
+        {
+          "epoch": 4,
+          "train_loss": 1.6027348537761867,
+          "train_accuracy": 0.5239404352806415,
+          "val_loss": 1.7547760814268958,
+          "val_accuracy": 0.46096256684491976
+        },
+        {
+          "epoch": 5,
+          "train_loss": 1.4074734037274756,
+          "train_accuracy": 0.57709049255441,
+          "val_loss": 1.7229931195151997,
+          "val_accuracy": 0.49518716577540106
+        }
+      ],
+      "classification_report": {
+        "Charity & Social Responsibility": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 11.0
+        },
+        "Community Defense & Struggle": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 7.0
+        },
+        "Creation, Signs & Reflection": {
+          "precision": 0.44,
+          "recall": 0.6875,
+          "f1-score": 0.5365853658536586,
+          "support": 96.0
+        },
+        "General Guidance & Reflection": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 12.0
+        },
+        "Hereafter & Accountability": {
+          "precision": 0.47619047619047616,
+          "recall": 0.5102040816326531,
+          "f1-score": 0.49261083743842365,
+          "support": 98.0
+        },
+        "Justice, Character & Ethics": {
+          "precision": 1.0,
+          "recall": 0.043478260869565216,
+          "f1-score": 0.08333333333333333,
+          "support": 46.0
+        },
+        "Knowledge & Learning": {
+          "precision": 0.75,
+          "recall": 0.0967741935483871,
+          "f1-score": 0.17142857142857143,
+          "support": 31.0
+        },
+        "Law, Family & Community": {
+          "precision": 0.2028985507246377,
+          "recall": 0.1917808219178082,
+          "f1-score": 0.19718309859154928,
+          "support": 73.0
+        },
+        "Mercy, Forgiveness & Hope": {
+          "precision": 0.8571428571428571,
+          "recall": 0.36363636363636365,
+          "f1-score": 0.5106382978723404,
+          "support": 33.0
+        },
+        "Patience, Trials & Resilience": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 9.0
+        },
+        "Prophets & Nations": {
+          "precision": 0.5205479452054794,
+          "recall": 0.4523809523809524,
+          "f1-score": 0.4840764331210191,
+          "support": 84.0
+        },
+        "Revelation & Guidance": {
+          "precision": 0.43478260869565216,
+          "recall": 0.6,
+          "f1-score": 0.5042016806722689,
+          "support": 100.0
+        },
+        "Supplication & Personal Spirituality": {
+          "precision": 0.6923076923076923,
+          "recall": 0.3103448275862069,
+          "f1-score": 0.42857142857142855,
+          "support": 29.0
+        },
+        "Tawhid & Faith": {
+          "precision": 0.5667574931880109,
+          "recall": 0.8188976377952756,
+          "f1-score": 0.6698872785829307,
+          "support": 254.0
+        },
+        "Warning, Sin & Repentance": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 28.0
+        },
+        "Worship & Devotion": {
+          "precision": 1.0,
+          "recall": 0.04,
+          "f1-score": 0.07692307692307693,
+          "support": 25.0
+        },
+        "accuracy": 0.4946581196581197,
+        "macro avg": {
+          "precision": 0.4337892264659253,
+          "recall": 0.25718732121045074,
+          "f1-score": 0.25971496264928756,
+          "support": 936.0
+        },
+        "weighted avg": {
+          "precision": 0.5101405873598107,
+          "recall": 0.4946581196581197,
+          "f1-score": 0.44419520494296083,
+          "support": 936.0
+        }
+      }
+    }
+  },
+  "created_at_unix": 1779698501
+}
